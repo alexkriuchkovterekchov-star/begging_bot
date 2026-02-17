@@ -1,0 +1,93 @@
+{
+  "@dkokurina": {
+    "name": "Федя",
+    "role": "ученик",
+    "active": true,
+    "homework": "Чайковский",
+    "homework_date": "01.02",
+    "schedule": "в",
+    "reminders": [],
+    "chat_id": null,
+    "instrument": "гитара",
+    "reminder_enabled": true,
+    "rock_nickname": "",
+    "rock_nickname_date": "",
+    "lessons": [],
+    "admin_notes": "",
+    "lesson_price": 0,
+    "songs": [],
+    "birth_date": ""
+  },
+  "@oliolain": {
+    "name": "Oliolain",
+    "role": "ученик",
+    "active": true,
+    "homework": "Лалала",
+    "homework_date": "01.02",
+    "schedule": "Суббота или воскресенье",
+    "reminders": [],
+    "chat_id": null,
+    "instrument": "гитара",
+    "reminder_enabled": true,
+    "rock_nickname": "",
+    "rock_nickname_date": "",
+    "lessons": [],
+    "admin_notes": "",
+    "lesson_price": 0,
+    "songs": [],
+    "birth_date": ""
+  },
+  "@alinakarakurt": {
+    "name": "Alinakarakurt",
+    "role": "ученик",
+    "active": true,
+    "homework": "AC DC",
+    "homework_date": "31.01",
+    "schedule": "суббота 12",
+    "reminders": [],
+    "chat_id": null,
+    "instrument": "",
+    "reminder_enabled": true,
+    "rock_nickname": "",
+    "rock_nickname_date": "",
+    "lessons": [],
+    "admin_notes": "",
+    "lesson_price": 0,
+    "songs": [],
+    "birth_date": ""
+  },
+  "@rareoanwts татары!": {
+    "name": "Rareoanwts Татары!",
+    "role": "родитель",
+    "children": [],
+    "chat_id": null,
+    "active": true,
+    "homework_date": "",
+    "reminders": [],
+    "birth_date": ""
+  },
+  "@rareoanwts": {
+    "name": "Rareoanwts",
+    "role": "родитель",
+    "children": [
+      "@oliolain"
+    ],
+    "chat_id": 507785688,
+    "active": true,
+    "homework_date": "",
+    "reminders": [],
+    "birth_date": ""
+  },
+  "@👨‍👩‍👧 родители": {
+    "name": "👨‍👩‍👧 Родители",
+    "role": "родитель",
+    "children": [
+      "@oliolain"
+    ],
+    "chat_id": null,
+    "active": true,
+    "homework_date": "",
+    "reminders": [],
+    "birth_date": ""
+  }
+}
